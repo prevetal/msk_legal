@@ -11,6 +11,31 @@
 
 
 
+    /*--------------
+        Fancybox
+    --------------*/
+    .fancybox__slide
+    {
+        padding-top: 68px;
+    }
+
+
+    .fancybox__content > .f-button.is-close-btn,
+    .is-compact .fancybox__content > .f-button.is-close-btn
+    {
+        top: auto;
+        right: 0;
+        bottom: 100%;
+
+        margin-bottom: 8px;
+
+        --f-button-bg: var(--bg);
+        --f-button-width: 48px;
+        --f-button-height: 48px;
+    }
+
+
+
     /*-------------------
         First section
     -------------------*/

@@ -294,7 +294,7 @@ img.cover
 
 .fancybox__slide
 {
-    padding: var(--block_padding_s);
+    padding: var(--cont_padding);
 }
 
 
